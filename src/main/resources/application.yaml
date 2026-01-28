@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: immudb
+  mongodb:
+#    uri: mongodb://localhost:27017/immudb
+server:
+  port: 9999
+
